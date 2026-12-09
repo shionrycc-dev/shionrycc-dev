@@ -1,4 +1,12 @@
-## Hi there 👋
+## Hi, I'm Shion 👋
+
+I'm still learning to build AI.
+
+- Currently doing a 7-day coding programme on Kaggle
+- Learning Python and machine learning basics
+- Exploring a path into engineering
+
+Check back soon for my projects!
 
 <!--
 **shionrycc-dev/shionrycc-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
